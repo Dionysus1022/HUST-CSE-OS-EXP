@@ -1,0 +1,15 @@
+megs: 32
+romimage: file=/usr/share/bochs/BIOS-bochs-legacy
+vgaromimage: file=$BXSHARE/VGABIOS-lgpl-latest
+vga: extension=vbe, update_freq=15
+display_library: x
+floppya: 1_44=/home/dionysus/Desktop/os-exp/work/img/freedos.img, status=inserted
+floppyb: 1_44=/home/dionysus/Desktop/os-exp/work/img/pmtest.img, status=inserted
+boot: a
+log: /home/dionysus/Desktop/os-exp/work/logs/bochsout.txt
+mouse: enabled=0
+cpu: ips=15000000
+panic: action=fatal
+error: action=report
+info: action=ignore
+debug: action=ignore
